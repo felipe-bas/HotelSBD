@@ -1,0 +1,27 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Arquivos temporarios
+*.tmp
+*.temp
+*.log
+
+# Backup local do PostgreSQL (muito grande para Git)
+*.backup
+*.dump
+
+# Arquivos originais do trabalho (reorganizados)
+SBD_2025.1_FF_G10_JoaoVitorSeijiSatoCalvaroFelipeRodriguesBastosMauricioCawanga/
+SBD_2025.1_FF_G10_JoaoVitorSeijiSatoCalvaroFelipeRodriguesBastosMauricioCawanga.zip
+
+# Dados completos (opcional - descomente se quiser versionar)
+# sql/data.sql
+# sql/full_dump.sql
